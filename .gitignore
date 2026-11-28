@@ -1,0 +1,25 @@
+# Secrets & local overrides
+.env
+backend/.env
+frontend/.env
+frontend/.env.local
+
+# Build artifacts
+backend/target/
+frontend/dist/
+frontend/node_modules/
+*.class
+*.jar
+*.log
+
+# Local H2/SQLite files if created
+backend/data/
+*.mv.db
+*.trace.db
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
